@@ -15,7 +15,7 @@
 
 ## 🧑‍💻 About Me
 
-Results-driven Full-Stack Software Engineer with **~5 years of experience** building scalable enterprise applications across **Fintech**, **Financial Surveillance**, and **EdTech** domains. I specialize in Angular, ASP.NET Core, C#, and React — with a strong focus on clean architecture, API-first design, and measurable performance gains.
+Results-driven Full-Stack Software Engineer with **5 years of experience** building scalable enterprise applications across **Fintech**, **Financial Surveillance**, and **EdTech** domains. I specialize in Angular, ASP.NET Core, C#, and React — with a strong focus on clean architecture, API-first design, and measurable performance gains.
 
 - 🏢 Currently: **Developer III – Software Engineer** at US Technology Pvt. Ltd. (Fintech / Payment Platforms)
 - 🏆 Delivered **40% reduction** in manual processing workload via intelligent PDF automation
